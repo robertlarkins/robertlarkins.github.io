@@ -92,9 +92,10 @@ git worktree add -b my_feature myf
 If a branch exists on the remote but not locally, it can be checked out into a new worktree. Ensure origin is fetched first.
 ```bash
 git fetch origin
-# Creates a directory 'main' and creates a local 'main' branch tracking 'origin/main'
+# Creates a worktree 'main' and creates a local 'main' branch tracking 'origin/main'
 # Syntax: `git worktree add <path>`
-git worktree add main 
+git worktree add main
+git branch --set-upstream-to=origin/main main
 ```
 
 ### Checkout an existing local branch into a new worktree
